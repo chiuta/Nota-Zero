@@ -1,5 +1,9 @@
 # Jurnal de modificări — Nota Zero
 
+## 2.2.5 — 2026-12-13
+
+SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml (Book) pe nota-zero.chiuta.ro în loc de chiuta.github.io; recenzie.html primește descriere, adresă canonică și Open Graph.
+
 ## 2.2.4 — 2026-11-30
 
 fff-kit 1.8.2 + fff-texturi 1.2.0: bara de distribuire strânsă implicit pe orice ecran; «Buy Me a Coffee» apare după câteva minute de utilizare activă, fără să acopere alte elemente; contrast garantat (WCAG) pentru textul de pe texturile fractale.

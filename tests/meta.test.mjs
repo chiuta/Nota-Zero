@@ -13,7 +13,7 @@ let pass = 0, fail = 0;
 const ok = (c, n, i) => { if (c) { pass++; console.log('  ok   ' + n); } else { fail++; console.log('  FAIL ' + n + (i === undefined ? '' : ' ' + JSON.stringify(i))); } };
 const h = rd('index.html'), app = JSON.parse(rd('app.json'));
 const info = JSON.parse(h.match(/<script type="application\/json" id="fff-info">([\s\S]*?)<\/script>/)[1]);
-const og = h.match(/property="og:image" content="https:\/\/chiuta\.github\.io\/Nota-Zero\/([^"]+)"/);
+const og = h.match(/property="og:image" content="https:\/\/(?:nota-zero\.chiuta\.ro|chiuta\.github\.io\/Nota-Zero)\/([^"]+)"/);
 ok(og && fs.existsSync(path.join(R, og[1])), 'og:image indică un fișier existent în repo', og && og[1]);
 ok(app.version === info.version && info.version === h.match(/name="application-version" content="([^"]+)"/)[1], 'versiune coerentă app.json / fff-info / meta', [app.version, info.version]);
 ok(rd('sw.js').includes('VERSION = "' + app.version + '"'), 'sw.js are aceeași versiune');

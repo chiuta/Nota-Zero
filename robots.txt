@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nota-zero.chiuta.ro/sitemap.xml
