@@ -153,3 +153,6 @@ Nota Zero is a speculative-fiction short story about string theory by Alexandru 
 ### 1.4.2 — 2026-10-22
 - Audio reading controls (panel, buttons, voice selector, announcements) and the fiction notice in the footer are now translated into all 8 languages.
 
+## Keyboard
+
+`]` jumps to the next chapter and `[` to the previous one (not active while typing in a text field).

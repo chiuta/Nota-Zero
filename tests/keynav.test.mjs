@@ -1,0 +1,25 @@
+// Nota Zero — navigare cu tastele ] și [ între capitole. Rulare: node tests/keynav.test.mjs (PW_ROOT / CHROMIUM_PATH opționale)
+import {createRequire} from 'module';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const require = createRequire(process.env.PW_ROOT || '/opt/node-tools/package.json');
+const {chromium} = require('playwright');
+const APP = 'file://' + path.join(path.dirname(fileURLToPath(import.meta.url)), '..', 'index.html');
+let pass = 0, fail = 0; const ok = (c, n, i) => { if (c) { pass++; console.log('  ok   ' + n); } else { fail++; console.log('  FAIL ' + n, i ?? ''); } };
+const b = await chromium.launch({executablePath: process.env.CHROMIUM_PATH || undefined, args: ['--no-sandbox']});
+const ctx = await b.newContext({viewport: {width: 1280, height: 800}, locale: 'ro-RO', reducedMotion: 'reduce'});
+await ctx.route(/^https?:/, r => r.abort());
+const p = await ctx.newPage(), errs = []; p.on('pageerror', e => errs.push(e.message));
+await p.goto(APP, {waitUntil: 'domcontentloaded'}); await p.waitForTimeout(900);
+const focused = () => p.evaluate(() => document.activeElement && document.activeElement.id);
+await p.keyboard.press(']'); await p.waitForTimeout(400);
+const f1 = await focused(); ok(/^cap|^epilog|^science/.test(f1), '] mută focusul pe un capitol', f1);
+await p.keyboard.press(']'); await p.waitForTimeout(400);
+const f2 = await focused(); ok(f2 && f2 !== f1, '] a doua oară trece la capitolul următor', [f1, f2]);
+await p.keyboard.press('['); await p.waitForTimeout(400);
+ok((await focused()) === f1, '[ revine la capitolul precedent', await focused());
+await p.evaluate(() => { const i = document.createElement('input'); i.id = 'tmp-in'; document.body.prepend(i); i.focus(); });
+await p.keyboard.press(']'); await p.waitForTimeout(200);
+ok((await focused()) === 'tmp-in', 'în câmp de text tastele nu navighează', await focused());
+ok(errs.length === 0, 'fără erori JS', errs);
+await b.close(); console.log(`\n${pass} ok, ${fail} eșuate`); process.exit(fail ? 1 : 0);

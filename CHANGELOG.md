@@ -1,5 +1,9 @@
 # Jurnal de modificări — Nota Zero
 
+## Nepublicat
+
+Navigare de la tastatură între capitole: `]` = capitolul următor, `[` = cel precedent (focus mutat pe capitol, titlul anunțat cititoarelor de ecran; nu se activează în câmpuri de text; respectă „Fără animații”). Test: `tests/keynav.test.mjs`.
+
 ## 2.2.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml (Book) pe nota-zero.chiuta.ro în loc de chiuta.github.io; recenzie.html primește descriere, adresă canonică și Open Graph.
