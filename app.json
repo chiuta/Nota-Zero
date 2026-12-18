@@ -15,8 +15,8 @@
   "storageKeys": [
     "notes"
   ],
-  "sizeBytes": 1703061,
-  "sha256": "ff62cc930ea5a8e2fe3bf56afb6729390064828424c06b9585201ec455b1da92",
+  "sizeBytes": 1704676,
+  "sha256": "15d57593218ca25531fa1b0625b42d51565d99abd27efcbccfdad67a15976df2",
   "csp": {
     "present": true,
     "directives": {
