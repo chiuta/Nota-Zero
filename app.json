@@ -15,8 +15,8 @@
   "storageKeys": [
     "notes"
   ],
-  "sizeBytes": 1705011,
-  "sha256": "c45818e21c2a7f3521d532bec14fe2968e00a4665810699c77dbffafe0d4ee94",
+  "sizeBytes": 1707449,
+  "sha256": "83327206a7a1ee919278842ae6946a1c52a20d3c446200f37410507e2cf10788",
   "csp": {
     "present": true,
     "directives": {
@@ -29,7 +29,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×9",
+      "script-src": "'self' blob: sha256×10",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
