@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "slug": "Nota-Zero",
+  "slug": "nota-zero",
   "name": "Nota Zero · Alexandru Ionuț Chiuță",
   "version": "2.2.5",
   "updated": "2026-12-13",
@@ -15,8 +15,8 @@
   "storageKeys": [
     "notes"
   ],
-  "sizeBytes": 1708771,
-  "sha256": "eabf6d2b1dab407bdb4a7ded167406cf1f246b9e46a3b32e80ef3518b30913fd",
+  "sizeBytes": 1709585,
+  "sha256": "53014121b452cd6a66840cad0ca287837a323d06014c09e439856d4bb9104c8b",
   "csp": {
     "present": true,
     "directives": {
@@ -29,7 +29,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' blob: sha256×10",
+      "script-src": "'self' blob: sha256×11",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
