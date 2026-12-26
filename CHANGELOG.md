@@ -1,5 +1,10 @@
 # Jurnal de modificări — Nota Zero
 
+## 2.3.0 — 2026-12-26
+
+- Actualizare automată v2: bara „Este disponibilă o versiune nouă” apare în cele 8 limbi ale interfeței, versiunea nouă se caută la deschidere și la revenirea în filă, iar orice republicare a paginii (nu doar schimbarea numărului de versiune) e detectată; pagina se reîncarcă doar după „Actualizează”.
+- Data afișată lângă versiune (în pagină / în copia de siguranță) rămăsese la o lansare veche: aliniată cu `last-updated`.
+
 ## 2.2.5 — 2026-12-13
 
 SEO: adresă canonică pe domeniul propriu, Open Graph și Twitter complete, JSON-LD, robots.txt și sitemap.xml (Book) pe nota-zero.chiuta.ro în loc de chiuta.github.io; recenzie.html primește descriere, adresă canonică și Open Graph.
